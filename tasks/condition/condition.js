@@ -14,14 +14,14 @@ const y = 7;
 //TODO put your code here
 
 if (y < 10) {
-    z1 = x + y;  // assign the sum to z
+    z1 = x + y;  
 } else {
-    z1 = x * y;  // assign the product to z
+    z1 = x * y;  
 }
+console.log(z1); 
 
-console.log(z1); // now you can use z anywhere
 
- let z2 = y < 10 ? x + y : x * y; 
+let z2 = y < 10 ? x + y : x * y; 
 
 
 /** TODO
