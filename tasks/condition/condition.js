@@ -7,11 +7,20 @@
  * Task 2 - ternary operator - z2
  */
 let z1;
-let z2;
+
 const x = 3;
 const y = 7;
 
 //TODO put your code here
+
+if (y < 10) {
+   z1 = x + y;
+  } else {
+     z1 = x * y;
+    };
+
+let z2 = y < 10 ? (x + y) : x * y;
+
 
 
 
@@ -28,6 +37,20 @@ const operator = "add";
 
 //TODO put your code here
 
+if (operator === "add") {
+        task2 = alpha + beta;
+} else if (operator === "subtract") {
+        task2 = alpha - beta;
+} else if (operator === "multiply") {
+        task2 = alpha * beta;
+} else if (operator === "divide") {
+        task2 = alpha / beta;
+} else {
+        task2 = null; 
+      }
+      
+
+
 
 
 /**
@@ -41,11 +64,20 @@ const operator = "add";
  * - 2701 - 6500: 45
  * assign result to discount variable
  */
-const redemption = 420;
+const redemption = 6500;
 let discount;
 
 //TODO put your code here
 
+if (redemption >= 0 && redemption <= 350) { 
+    discount = 0;
+  } else if (redemption >= 351 && redemption <= 1350) {
+    discount = 15;
+}  else if (redemption >= 1351 && redemption <= 2700) {
+    discount = 30;
+}   else if (redemption >= 2701 && redemption <= 6500) {
+    discount = 45;
+   };  
 
 module.exports = {
     z1,
